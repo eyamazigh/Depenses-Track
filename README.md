@@ -4,13 +4,13 @@ An Android mobile application that helps users track and manage their personal e
 
 ---
 
-## 🌟 About the Project
+## About the Project
 
 DepenseApp was designed to help users take control of their finances by logging daily expenses per category, setting budgets, and tracking spending over time. The app features user authentication, a clean category-based navigation system, and real-time data storage using Firebase.
 
 ---
 
-## 📱 Screens & Activities
+## Screens & Activities
 
 | Screen | Description |
 |--------|-------------|
@@ -38,7 +38,7 @@ DepenseApp was designed to help users take control of their finances by logging 
 
 ---
 
-## 💡 Features
+##  Features
 
 - User authentication (Sign up / Log in) with password visibility toggle
 - Category-based expense tracking: Home, Health, Bills, Fun, Hang Out
@@ -48,34 +48,6 @@ DepenseApp was designed to help users take control of their finances by logging 
 - Firebase real-time database integration for persistent data storage
 - Custom fonts and rounded UI components for a polished look
 - Add new expense categories dynamically
-
----
-
-## 📁 Project Structure
-
-```
-DepenseApp/
-│
-└── app/src/main/
-    ├── AndroidManifest.xml
-    │
-    ├── java/com/example/depenseapp/
-    │   ├── MainActivity.java       # Dashboard & navigation
-    │   ├── log_in.java             # Login screen
-    │   ├── sign_up.java            # Registration screen
-    │   ├── home.java               # Home budget + calendar
-    │   ├── health.java             # Health expenses
-    │   ├── bills.java              # Bills expenses
-    │   ├── fun.java                # Fun/entertainment expenses
-    │   ├── hang_out.java           # Hangout expenses
-    │   ├── add.java                # Add category
-    │   └── res.java                # Results/summary
-    │
-    ├── res/
-    │   ├── layout/                 # XML UI layouts per screen
-    │   ├── drawable/               # Icons & UI components
-    │   └── font/                   # Custom fonts
-```
 
 ---
 
@@ -119,13 +91,6 @@ This project was developed using the **Scrum framework**:
 
 ## 📅 Project Info
 
-- **Year:** 2021–2024 (License degree project — ESEN)
+- **Year:** 2023-2024
 - **Type:** Academic Android mobile application
 - **Team project:** Developed collaboratively using Scrum
-
----
-
-## 📬 Contact
-
-Eya Mazigh — eyamazigh20@gmail.com  
-LinkedIn: [linkedin.com/in/mazigh-eya](https://www.linkedin.com/in/mazigh-eya)
